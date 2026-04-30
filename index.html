@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Arnav Vaidya — Portfolio. Marketing & Communications at Carleton University. Strategy, Culture, Brands.">
+  <title>Arnav Vaidya — Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Mono:wght@300;400&family=DM+Sans:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div id="cur"></div>
+  <div id="ring"></div>
+
+  <!-- PAGE 1 — LANDING -->
+  <div class="page active" id="p1">
+    <div class="p1-grid">
+      <div class="p1-left">
+        <p class="p1-eyebrow">Strategy · Culture · Brands</p>
+        <h1 class="p1-name">Arnav<br><em>Vaidya</em></h1>
+        <div class="p1-rule"></div>
+        <p class="p1-bio">
+          A Carleton University student at the intersection of Marketing and Communications.
+          Analytically wired. Culturally curious. Building the case that strategy and taste aren't opposites.
+        </p>
+        <div class="p1-btn-wrap">
+          <button class="p1-btn" onclick="goTo('p2')">Enter Portfolio</button>
+          <span class="p1-hint">↓ Choose your path inside</span>
+        </div>
+      </div>
+      <div class="p1-right">
+        <div class="p1-bg-letter">A</div>
+        <div class="p1-facts">
+          <div class="p1-fact">
+            <p class="fact-label">Where I'm From</p>
+            <p class="fact-title">Carleton University, Ottawa</p>
+            <p class="fact-body">Marketing & Communications student. Indian roots with a global perspective shaped by experiences in Spain, India, and Canada.</p>
+          </div>
+          <div class="p1-fact">
+            <p class="fact-label">How I Think</p>
+            <p class="fact-title">Insight Meets Structure</p>
+            <p class="fact-body">I like frameworks and structure, but I'm always focused on the bigger question: why people think, feel, and behave the way they do.</p>
+          </div>
+          <div class="p1-fact">
+            <p class="fact-label">What Draws Me to Advertising</p>
+            <p class="fact-title">Ideas That Stay</p>
+            <p class="fact-body">The best advertising sticks with people. I still remember certain Nike ads from my childhood. That ability to create ideas people carry with them is what draws me to advertising and branding.</p>
+          </div>
+          <div class="p1-fact">
+            <p class="fact-label">Outside the Classroom</p>
+            <p class="fact-title">Football tactics, game strategy, SEO dashboards.</p>
+            <p class="fact-body">I approach everything the same way — with curiosity and a framework.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="p1-bar">
+      <span>Arnav Vaidya · Portfolio 2025</span>
+      <span>Marketing & Communications · Carleton University</span>
+      <span>Ottawa, <em>Canada</em></span>
+    </div>
+  </div>
+
+  <!-- PAGE 2 — CHOOSE PATH -->
+  <div class="page" id="p2">
+    <div class="p2-topbar">
+      <span class="p2-logo">Arnav Vaidya</span>
+      <button class="p2-back" onclick="goTo('p1')">← Back</button>
+    </div>
+    <div class="p2-split">
+      <div class="path path-am" onclick="goTo('p3')">
+        <div class="path-watermark">AM</div>
+        <p class="path-num">Track 01</p>
+        <h2 class="path-title">Account<br><em>Management</em></h2>
+        <p class="path-desc">The strategic, client-facing side of advertising where briefs become direction and strong relationships turn into meaningful results.</p>
+        <ul class="path-list">
+          <li>Marketing Strategy & Planning</li>
+          <li>Analytics & Performance Mindset</li>
+          <li>Client & Stakeholder Thinking</li>
+          <li>Organized and Deadline-Driven</li>
+        </ul>
+        <button class="path-enter" onclick="goTo('p3'); event.stopPropagation();">Enter this track →</button>
+      </div>
+      <div class="path path-bs" onclick="goTo('p5')">
+        <div class="path-watermark">BS</div>
+        <p class="path-num">Track 02</p>
+        <h2 class="path-title">Brand &<br><em>Strategy</em></h2>
+        <p class="path-desc">The insight-driven side. Understanding people, culture, and markets to shape ideas that actually work for brands.</p>
+        <ul class="path-list">
+          <li>Consumer & Cultural Insight</li>
+          <li>Brand Positioning & Strategy</li>
+          <li>Audience Segmentation & Targeting</li>
+          <li>Insight-Led Campaign Thinking</li>
+        </ul>
+        <button class="path-enter" onclick="goTo('p5'); event.stopPropagation();">Enter this track →</button>
+      </div>
+      <div class="path path-cr" onclick="goTo('p4')">
+        <div class="path-watermark">CR</div>
+        <p class="path-num">Track 03</p>
+        <h2 class="path-title">Creative<br><em>Direction</em></h2>
+        <p class="path-desc">The idea-first side of advertising. Where cultural curiosity meets writing and concepts that earn attention.</p>
+        <ul class="path-list">
+          <li>Campaign Concepting & Copywriting</li>
+          <li>Cultural & Consumer Analysis</li>
+          <li>Brand Storytelling & Identity</li>
+          <li>Art Direction Sensibility</li>
+        </ul>
+        <button class="path-enter" onclick="goTo('p4'); event.stopPropagation();">Enter this track →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 3 — ACCOUNT MANAGEMENT -->
+  <div class="page" id="p3">
+    <nav class="track-nav">
+      <span class="track-logo">Arnav Vaidya</span>
+      <span class="track-badge">Account Management</span>
+      <button class="track-back" onclick="goTo('p2')">← Choose differently</button>
+    </nav>
+    <div class="am-hero reveal">
+      <div>
+        <p class="am-eyebrow">Account Management Track</p>
+        <h1>The strategic<br><em>side of me.</em></h1>
+      </div>
+      <div class="am-hero-r">
+        <p>I think in systems. I plan before I act. The best account people aren't just organised — they're <strong>the bridge between what the client needs and what the creative team can make possible.</strong></p>
+      </div>
+    </div>
+    <div class="am-strengths reveal">
+      <div class="am-str"><p class="str-num">01</p><p class="str-name">Strategic Frameworks</p><p class="str-desc">SWOT, PESTEL, Porter's 5, STP — applied to real briefs, not just textbooks.</p></div>
+      <div class="am-str"><p class="str-num">02</p><p class="str-name">Digital Analytics</p><p class="str-desc">GA4, SEMrush, funnel thinking, A/B logic. I measure what matters.</p></div>
+      <div class="am-str"><p class="str-num">03</p><p class="str-name">Client-Side Thinking</p><p class="str-desc">Grew up around a family design business. I understand what clients want vs. what they say.</p></div>
+      <div class="am-str"><p class="str-num">04</p><p class="str-name">Deadline Driven</p><p class="str-desc">Multi-course academic life trained me to prioritise, adapt, and deliver.</p></div>
+    </div>
+    <div class="am-work reveal">
+      <h2>Projects & Work <span>Academic + Personal</span></h2>
+      <div class="am-proj"><span class="ap-n">01</span><div><p class="ap-title">Add Your Strategy Project Title</p><p class="ap-sub">Marketing Strategy · Carleton University · 2024</p></div><div class="ap-tags"><span class="ap-tag">Market Analysis</span><span class="ap-tag">STP</span><span class="ap-tag">Campaign Plan</span></div><span class="ap-arrow">→</span></div>
+      <div class="am-proj"><span class="ap-n">02</span><div><p class="ap-title">Add Your Digital Marketing Project</p><p class="ap-sub">Analytics / SEO · Personal · 2024</p></div><div class="ap-tags"><span class="ap-tag">SEMrush</span><span class="ap-tag">GA4</span><span class="ap-tag">Funnel</span></div><span class="ap-arrow">→</span></div>
+      <div class="am-proj"><span class="ap-n">03</span><div><p class="ap-title">Add Another Project or Case Study</p><p class="ap-sub">Brand / Consumer Research · 2023</p></div><div class="ap-tags"><span class="ap-tag">Research</span><span class="ap-tag">Insight</span><span class="ap-tag">Strategy</span></div><span class="ap-arrow">→</span></div>
+    </div>
+    <div class="am-cta reveal">
+      <div><p>Ready to contribute from day one.</p><span>Open to opportunities · Ottawa / Hybrid</span></div>
+      <div class="am-cta-btns"><a href="mailto:arnav@email.com" class="am-btn fill">Get in Touch</a><a href="#" class="am-btn ghost">Download CV</a></div>
+    </div>
+  </div>
+
+  <!-- PAGE 4 — CREATIVE -->
+  <div class="page" id="p4">
+    <nav class="track-nav">
+      <span class="track-logo">Arnav Vaidya</span>
+      <span class="track-badge">Creative</span>
+      <button class="track-back" onclick="goTo('p2')">← Choose differently</button>
+    </nav>
+    <div class="cr-hero reveal">
+      <div class="cr-hero-inner">
+        <div>
+          <p class="cr-eyebrow">Creative Track</p>
+          <h1>The idea-first<br><em>side of me.</em></h1>
+        </div>
+        <div class="cr-hero-r">
+          <p>I've always been more interested in <strong>why something lands</strong> than how it was made. Culture, symbolism, identity — I dissect them the same way I dissect a brief.</p>
+        </div>
+      </div>
+    </div>
+    <div class="cr-work reveal">
+      <h2>Creative Work <span>Academic + Personal</span></h2>
+      <div class="cr-grid">
+        <div class="cr-card cc1"><div class="cr-card-bg"></div><div class="cr-card-dot"></div><div class="cr-card-body"><span class="cc-type">Campaign Concept</span><span class="cc-tag">Brand Strategy · 2024</span><h3 class="cc-title">Add Your Creative Project Title</h3><p class="cc-desc">What was the brief, the insight, the idea?</p></div><div class="cc-arrow">↗</div></div>
+        <div class="cr-card cc2"><div class="cr-card-bg"></div><div class="cr-card-dot"></div><div class="cr-card-body"><span class="cc-type">Cultural Analysis</span><span class="cc-tag">COMS Paper · 2024</span><h3 class="cc-title">Add Your Writing or Analysis</h3><p class="cc-desc">What cultural moment or brand did you unpack?</p></div><div class="cc-arrow">↗</div></div>
+        <div class="cr-card cc3"><div class="cr-card-bg"></div><div class="cr-card-dot"></div><div class="cr-card-body"><span class="cc-type">Copywriting</span><span class="cc-tag">Personal · 2023</span><h3 class="cc-title">Add a Writing Sample or Concept</h3><p class="cc-desc">A spec ad, a tagline, a piece you're proud of.</p></div><div class="cc-arrow">↗</div></div>
+        <div class="cr-card-empty"><span class="plus">+</span><p>More coming<br>as I build</p></div>
+      </div>
+    </div>
+    <div class="cr-thinking reveal">
+      <h2>How I Think <span>Three questions. Honest answers.</span></h2>
+      <div class="cr-qs">
+        <div class="cr-q"><p class="cq-n">Question 01</p><p class="cq-q">"What makes someone choose a brand over a cheaper alternative?"</p><p class="cq-a">It's rarely the product. It's the meaning the brand lets people borrow. Identity first. Features second. That's where strategy lives.</p></div>
+        <div class="cr-q"><p class="cq-n">Question 02</p><p class="cq-q">"Why do some campaigns feel cultural and others just feel like ads?"</p><p class="cq-a">Because culture isn't a channel. The best work contributes something — a perspective, a laugh, a truth — before it asks for anything back.</p></div>
+        <div class="cr-q"><p class="cq-n">Question 03</p><p class="cq-q">"What would you bring to a creative team on day one?"</p><p class="cq-a">Hunger, structured instincts, and the honest awareness that I have more to learn than to prove — which is exactly why I'd learn fast.</p></div>
+      </div>
+    </div>
+    <div class="cr-contact reveal">
+      <div><h2 class="cr-ct-title">Let's find out<br><em>where I fit.</em></h2><p class="cr-ct-sub">Looking for opportunities to learn from people who take ideas seriously. If something here caught your eye — I'd genuinely love to talk.</p></div>
+      <div class="cr-links">
+        <a href="mailto:arnav@email.com" class="cr-link"><span class="cl-icon">Email</span><span class="cl-text">arnav@email.com</span></a>
+        <a href="https://www.linkedin.com/in/arnav-vaidya1025/" class="cr-link" target="_blank" rel="noopener noreferrer"><span class="cl-icon">LinkedIn</span><span class="cl-text">/in/arnav-vaidya1025</span></a>
+        <a href="#" class="cr-link"><span class="cl-icon">Resume</span><span class="cl-text">Download CV ↓</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- PAGE 5 — BRAND & STRATEGY -->
+  <div class="page" id="p5">
+    <nav class="track-nav">
+      <span class="track-logo">Arnav Vaidya</span>
+      <span class="track-badge">Brand & Strategy</span>
+      <button class="track-back" onclick="goTo('p2')">← Choose differently</button>
+    </nav>
+    <div class="bs-hero reveal">
+      <div>
+        <p class="bs-eyebrow">Brand & Strategy Track</p>
+        <h1>The insight-driven<br><em>side of me.</em></h1>
+      </div>
+      <div class="bs-hero-r">
+        <p>Before an idea can be great, it has to be <strong>true</strong> — true to the brand, true to the audience, true to the moment. I'm drawn to the work that happens before the brief gets written: understanding people, reading culture, and finding the tension a brand can own.</p>
+      </div>
+    </div>
+    <div class="bs-pillars reveal">
+      <div class="bs-pillar"><p class="bp-num">01</p><p class="bp-name">Consumer & Cultural Insight</p><p class="bp-desc">Understanding what people actually want, not just what they say. Reading culture to find where a brand fits.</p></div>
+      <div class="bs-pillar"><p class="bp-num">02</p><p class="bp-name">Brand Positioning & Strategy</p><p class="bp-desc">Defining what a brand stands for, who it's for, and why it matters in a crowded market.</p></div>
+      <div class="bs-pillar"><p class="bp-num">03</p><p class="bp-name">Audience Segmentation</p><p class="bp-desc">STP thinking applied to real briefs — finding the right people and crafting the right message.</p></div>
+      <div class="bs-pillar"><p class="bp-num">04</p><p class="bp-name">Insight-Led Campaigns</p><p class="bp-desc">Strategy that feeds directly into creative — not a separate document, but the foundation of the idea.</p></div>
+    </div>
+    <div class="bs-work reveal">
+      <h2>Projects & Work <span>Academic + Personal</span></h2>
+      <div class="bs-proj"><span class="bp-n">01</span><div><p class="bp-title">Add Your Brand Strategy Project</p><p class="bp-sub">Brand Positioning · Carleton University · 2024</p></div><div class="bp-tags"><span class="bp-tag">Positioning</span><span class="bp-tag">STP</span><span class="bp-tag">Insight</span></div><span class="bp-arrow">→</span></div>
+      <div class="bs-proj"><span class="bp-n">02</span><div><p class="bp-title">Add a Consumer Research Project</p><p class="bp-sub">Consumer Behaviour · Carleton University · 2024</p></div><div class="bp-tags"><span class="bp-tag">Consumer Insight</span><span class="bp-tag">Cultural Analysis</span></div><span class="bp-arrow">→</span></div>
+      <div class="bs-proj"><span class="bp-n">03</span><div><p class="bp-title">Add a Market or Campaign Analysis</p><p class="bp-sub">Strategy · Personal · 2023</p></div><div class="bp-tags"><span class="bp-tag">PESTEL</span><span class="bp-tag">Segmentation</span><span class="bp-tag">Campaign</span></div><span class="bp-arrow">→</span></div>
+    </div>
+    <div class="bs-thinking reveal">
+      <h2>How I Think <span>On brand and strategy</span></h2>
+      <div class="bs-qs">
+        <div class="bs-q"><p class="cq-n">Question 01</p><p class="cq-q">"What's the difference between a brand and a product?"</p><p class="cq-a">A product is what you sell. A brand is what people believe about you before they buy. Strategy is the work of making those two things align.</p></div>
+        <div class="bs-q"><p class="cq-n">Question 02</p><p class="cq-q">"How do you find an insight that's actually useful?"</p><p class="cq-a">You stop looking for what people say they want and start looking for the tension between who they are and who they want to be. That gap is where brands live.</p></div>
+        <div class="bs-q"><p class="cq-n">Question 03</p><p class="cq-q">"What makes a positioning actually stick?"</p><p class="cq-a">Truth plus tension. It has to be true to the brand and create a space no one else owns. Generic positioning is just expensive wallpaper.</p></div>
+      </div>
+    </div>
+    <div class="bs-cta reveal">
+      <div><p>Ready to think before the brief.</p><span>Open to opportunities · Ottawa / Hybrid</span></div>
+      <div class="bs-cta-btns"><a href="mailto:arnav@email.com" class="bs-btn fill">Get in Touch</a><a href="#" class="bs-btn ghost">Download CV</a></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
